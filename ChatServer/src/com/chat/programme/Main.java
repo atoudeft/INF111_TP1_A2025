@@ -23,7 +23,7 @@ public class Main {
     public static void main(String[] args) {
 
         Scanner clavier = new Scanner(System.in);
-        String saisie;
+        String saisie = null;
 
         Serveur serveur = new ServeurChat(Config.PORT_SERVEUR);
         if (serveur.demarrer()) {
